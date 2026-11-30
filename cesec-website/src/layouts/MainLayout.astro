@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+const { title = 'CESEC', description = 'Le cercle étudiant ESPO à Louvain-la-Neuve.' } = Astro.props;
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} | CESEC</title>
+  </head>
+  <body>
+    <header class="bg-[var(--cesec-navy)] text-white">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+        <a href="/" class="text-xl font-black tracking-wide">CESEC</a>
+        <nav class="flex flex-wrap gap-5 text-sm font-semibold">
+          <a href="/cercle">Le cercle</a>
+          <a href="/folklore">Folklore</a>
+          <a href="/evenements">Événements</a>
+          <a href="/archives">Archives</a>
+          <a href="/contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer class="mt-20 bg-[var(--cesec-navy)] px-6 py-10 text-center text-sm text-white">
+      <p>CESEC · Cercle étudiant ESPO · Louvain-la-Neuve</p>
+    </footer>
+  </body>
+</html>

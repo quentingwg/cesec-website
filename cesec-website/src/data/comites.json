@@ -1,0 +1,26 @@
+[
+  {
+    "year": "2025–2026",
+    "slug": "2025-2026",
+    "description": "Exemple de fiche à compléter avec les informations vérifiées.",
+    "photo": "",
+    "members": [
+      {
+        "name": "Nom à compléter",
+        "role": "Fonction à compléter"
+      }
+    ]
+  },
+  {
+    "year": "2024–2025",
+    "slug": "2024-2025",
+    "description": "Exemple de fiche à compléter avec les informations vérifiées.",
+    "photo": "",
+    "members": [
+      {
+        "name": "Nom à compléter",
+        "role": "Fonction à compléter"
+      }
+    ]
+  }
+]

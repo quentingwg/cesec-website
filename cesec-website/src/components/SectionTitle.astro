@@ -1,0 +1,8 @@
+---
+const { eyebrow, title, intro } = Astro.props;
+---
+<div class="mb-8 max-w-3xl">
+  {eyebrow && <p class="mb-2 text-sm font-bold uppercase tracking-[0.18em] text-[var(--cesec-burgundy)]">{eyebrow}</p>}
+  <h2 class="text-3xl font-black tracking-tight text-[var(--cesec-navy)] md:text-4xl">{title}</h2>
+  {intro && <p class="mt-3 text-lg leading-relaxed text-slate-600">{intro}</p>}
+</div>

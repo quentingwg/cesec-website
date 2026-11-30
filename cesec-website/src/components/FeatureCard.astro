@@ -1,0 +1,12 @@
+---
+const { title, description, href = '#', image } = Astro.props;
+---
+<a href={href} class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+  {image
+    ? <img src={image} alt="" class="h-48 w-full object-cover" />
+    : <div class="h-48 bg-gradient-to-br from-[var(--cesec-navy)] to-slate-700"></div>}
+  <div class="p-6">
+    <h3 class="text-xl font-extrabold text-[var(--cesec-navy)] group-hover:underline">{title}</h3>
+    <p class="mt-2 leading-relaxed text-slate-600">{description}</p>
+  </div>
+</a>

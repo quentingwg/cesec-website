@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Palette provisoire : à ajuster à partir du logo officiel */
+  --cesec-navy: #172b49;
+  --cesec-yellow: #e7bd45;
+  --cesec-burgundy: #7d263b;
+  --cesec-cream: #f5f1e9;
+  --cesec-ink: #20242b;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cesec-cream);
+  color: var(--cesec-ink);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+a { color: inherit; }

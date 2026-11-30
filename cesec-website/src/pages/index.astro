@@ -1,0 +1,23 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+---
+<MainLayout title="Accueil">
+  <section class="bg-[var(--cesec-navy)] px-6 py-24 text-white md:py-32">
+    <div class="mx-auto max-w-6xl">
+      <p class="mb-4 font-bold uppercase tracking-[0.2em] text-[var(--cesec-yellow)]">Cercle étudiant ESPO</p>
+      <h1 class="max-w-4xl text-5xl font-black leading-tight md:text-7xl">Bienvenue au CESEC.</h1>
+      <p class="mt-6 max-w-2xl text-lg text-white/80">La vie étudiante, le folklore et les souvenirs du cercle ESPO à Louvain-la-Neuve.</p>
+      <a href="/cercle" class="mt-8 inline-flex rounded-full bg-[var(--cesec-yellow)] px-6 py-3 font-bold text-[var(--cesec-navy)]">Découvrir le cercle</a>
+    </div>
+  </section>
+  <section class="mx-auto max-w-6xl px-6 py-20">
+    <SectionTitle eyebrow="Explorer" title="La vie du CESEC" intro="Une première structure pour retrouver les grandes facettes du cercle. Les contenus seront complétés lors de la migration." />
+    <div class="grid gap-6 md:grid-cols-3">
+      <FeatureCard title="Le cercle" description="Découvrir le CESEC, son histoire et ses équipes." href="/cercle" />
+      <FeatureCard title="Folklore" description="Les traditions, les symboles et les moments qui font vivre le cercle." href="/folklore" />
+      <FeatureCard title="Archives" description="Retrouver les comités et les souvenirs des années précédentes." href="/archives" />
+    </div>
+  </section>
+</MainLayout>

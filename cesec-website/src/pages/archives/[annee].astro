@@ -1,0 +1,21 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import committees from '../../data/comites.json';
+
+export function getStaticPaths() {
+  return committees.map((committee) => ({ params: { annee: committee.slug }, props: { committee } }));
+}
+const { committee } = Astro.props;
+---
+<MainLayout title={`Comité ${committee.year}`}>
+  <section class="mx-auto max-w-5xl px-6 py-20">
+    <a href="/archives" class="font-semibold text-[var(--cesec-burgundy)]">← Toutes les archives</a>
+    <h1 class="mt-5 text-5xl font-black text-[var(--cesec-navy)]">Comité {committee.year}</h1>
+    <p class="mt-4 text-slate-600">{committee.description}</p>
+    {committee.photo && <img src={committee.photo} alt={`Photo du comité ${committee.year}`} class="mt-8 w-full rounded-2xl object-cover" />}
+    <h2 class="mt-12 text-2xl font-extrabold text-[var(--cesec-navy)]">Membres</h2>
+    <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+      {committee.members.map((member) => <li class="rounded-xl bg-white p-4"><strong>{member.name}</strong><span class="block text-sm text-slate-600">{member.role}</span></li>)}
+    </ul>
+  </section>
+</MainLayout>
